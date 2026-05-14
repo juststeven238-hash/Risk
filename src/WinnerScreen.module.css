@@ -1,0 +1,64 @@
+.overlay {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,0.92);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 300;
+  animation: fade-in 0.4s ease;
+}
+
+.modal {
+  background: #1f1509;
+  border: 1px solid #4a3510;
+  border-top: 4px solid #d4a843;
+  border-radius: 16px;
+  padding: 44px 56px;
+  text-align: center;
+  animation: slide-in 0.4s ease;
+  box-shadow: 0 24px 80px rgba(0,0,0,0.9), 0 0 60px rgba(212,168,67,0.1);
+}
+
+.trophy {
+  font-size: 72px;
+  margin-bottom: 16px;
+  filter: drop-shadow(0 0 20px rgba(212,168,67,0.6));
+}
+
+.name {
+  font-family: 'Cinzel', serif;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.headline {
+  font-family: 'Cinzel', serif;
+  font-size: 18px;
+  color: #d4a843;
+  letter-spacing: 3px;
+  margin-bottom: 8px;
+}
+
+.sub {
+  font-size: 14px;
+  color: #8b7355;
+  font-style: italic;
+  margin-bottom: 28px;
+}
+
+.btn {
+  padding: 12px 40px;
+  background: linear-gradient(180deg, #3d2510 0%, #2d1a08 100%);
+  border: 1px solid #8b6914;
+  border-top-color: #d4a843;
+  color: #d4a843;
+  border-radius: 8px;
+  font-family: 'Cinzel', serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  transition: all 0.2s;
+}
+.btn:hover {
+  background: linear-gradient(180deg, #4a2d12 0%, #371f09 100%);
+  box-shadow: 0 0 24px rgba(212,168,67,0.25);
+}

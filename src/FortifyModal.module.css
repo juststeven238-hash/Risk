@@ -1,0 +1,135 @@
+.overlay {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,0.82);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 200;
+  animation: fade-in 0.2s ease;
+}
+
+.modal {
+  background: #1f1509;
+  border: 1px solid #4a3510;
+  border-top: 3px solid #2980b9;
+  border-radius: 12px;
+  padding: 24px 28px;
+  width: 360px;
+  animation: slide-in 0.25s ease;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.8);
+}
+
+.title {
+  font-family: 'Cinzel', serif;
+  font-size: 22px;
+  color: #d4a843;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.route {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+  padding: 14px;
+  background: #1a1208;
+  border: 1px solid #2a1a08;
+  border-radius: 8px;
+}
+
+.routeBox { flex: 1; text-align: center; }
+
+.routeName {
+  font-family: 'Cinzel', serif;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.routeArmies {
+  font-size: 34px;
+  font-weight: 700;
+  color: #f0e6c8;
+  font-family: 'Cinzel', serif;
+  line-height: 1;
+}
+
+.routeLabel {
+  font-size: 10px;
+  color: #8b6914;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 2px;
+}
+
+.arrow {
+  font-size: 24px;
+  color: #4a3510;
+}
+
+.control { margin-bottom: 20px; }
+
+.controlHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.controlLabel {
+  font-size: 11px;
+  color: #8b6914;
+  font-family: 'Cinzel', serif;
+  letter-spacing: 1px;
+}
+
+.controlValue {
+  font-size: 18px;
+  font-weight: 700;
+  color: #d4a843;
+  font-family: 'Cinzel', serif;
+}
+
+.slider {
+  width: 100%;
+  accent-color: #2980b9;
+}
+
+.afterRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #8b7355;
+  margin-top: 8px;
+  font-style: italic;
+}
+
+.buttons { display: flex; gap: 8px; }
+
+.moveBtn {
+  flex: 2;
+  padding: 11px;
+  background: linear-gradient(180deg, #1a3a5a 0%, #102440 100%);
+  border: 1px solid #2980b9;
+  border-top-color: #3498db;
+  color: #aacce8;
+  border-radius: 7px;
+  font-family: 'Cinzel', serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: all 0.2s;
+}
+.moveBtn:hover { background: linear-gradient(180deg, #1e4470 0%, #132d4e 100%); }
+
+.cancelBtn {
+  flex: 1;
+  padding: 11px;
+  background: #1a1208;
+  border: 1px solid #2a1a08;
+  color: #8b7355;
+  border-radius: 7px;
+  font-family: 'Cinzel', serif;
+  font-size: 12px;
+  transition: all 0.2s;
+}
+.cancelBtn:hover { border-color: #4a3510; color: #c8b896; }
